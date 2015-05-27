@@ -1,1 +1,1 @@
-Welcome to the DustLang wiki!
+The full wiki will come soon!
